@@ -40,7 +40,7 @@ column name     | data type | details
 - index on `location`, `unique: true`
 - `host_id` references `users`
 - index on `host_id`
-- belongs_to host
+- `belongs_to host`
 - `has_many photos`
 - `has_many reviews`
 
@@ -59,10 +59,10 @@ column name     | data type | details
 
 - `user_id` references `users`
 - index on `user_id`
-- belongs_to user
+- `belongs_to user`
 - `listing_id` references `listings`
 - index on `listing_id`
-- belongs_to listing
+- `belongs_to listing`
 
 
 
