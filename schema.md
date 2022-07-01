@@ -64,6 +64,27 @@ column name     | data type | details
 - index on `listing_id`
 - `belongs_to listing`
 
+## `reviews`
+column name     | data type | details
+----------------|-----------|-----------------------
+`id `             | integer   | not null, primary key
+`reservation_id   | integer   | not null, indexed, foreign key
+`reviewer_id`.    | integer   | not null, indexed, foreign key
+`receiver_id`.    | integer   | not null, indexed, foreign key
+`rating`          | integer   | not null
+`comment`         | string    | not null
+`created_at`      | string    | not null
+`updated_at`      | string    | not null
+
+- `reservation_id` references `reservations`
+- index on `reservation_id`
+- `belongs_to reservation`
+- `reviewer_id` references `users`
+- index on `reviewer_id`
+- `belongs_to reviewer`
+- `receiver_id` references `users`
+- index on `receiver_id`
+- `belongs_to receiver`
 
 
 
