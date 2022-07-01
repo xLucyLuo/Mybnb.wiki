@@ -6,14 +6,17 @@ column name     | data type | details
 `email`           | string    | not null, indexed, unique
 `password_digest` | string    | not null
 `session_token`   | string    | not null, indexed, unique
-`created_at`      | string    | not null
-`updated_at`      | string    | not null
+`created_at`      | datetime  | not null
+`updated_at`      | datetime  | not null
 
 - index on `username`, `unique: true`
 - index on `email`, `unique: true`
 - index on `session_token`, `unique: true`
 - `has_many listings`
 - `has_many reservations`
+- `has_many reviews`
+- `has_many chats`
+
 
 ## `listings`
 column name     | data type | details
@@ -22,11 +25,15 @@ column name     | data type | details
 `title`           | string    | not null, indexed, unique
 `description`     | string    | not null
 `location`        | string    | not null, indexed, unique
+`price_units`     | string    | not null, default "per night"
 `price`           | integer   | not null
+`service fees`    | integer   | 
 `features`        | string    | not null
 `host_id`         | integer   | not null, indexed, foreign key
-`created_at`      | string    | not null
-`updated_at`      | string    | not null
+`start_date`      | datetime  | 
+`end_date`        | datetime  | 
+`created_at`      | datetime  | not null
+`updated_at`      | datetime  | not null
 
 - index on `title`, `unique: true`
 - index on `location`, `unique: true`
@@ -34,6 +41,28 @@ column name     | data type | details
 - index on `host_id`
 - belongs_to host
 - `has_many photos`
+- `has_many reviews`
+
+
+## `reservations`
+column name     | data type | details
+----------------|-----------|-----------------------
+`id `             | integer   | not null, primary key
+`user_id`         | integer   | not null, indexed, foreign key
+`listing_id`      | integer   | not null, indexed, foreign key
+`guests`          | integer   | not null
+`start_date`      | datetime  | not null
+`end_date`        | datetime  | not null
+`created_at`      | string    | not null
+`updated_at`      | string    | not null
+
+- `user_id` references `users`
+- index on `user_id`
+- belongs_to user
+- `listing_id` references `listings`
+- index on `listing_id`
+- belongs_to listing
+
 
 
 
