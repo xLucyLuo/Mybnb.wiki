@@ -41,8 +41,8 @@ column name     | data type | details
 - `host_id` references `users`
 - index on `host_id`
 - `belongs_to host`
-- `has_many photos`
 - `has_many reviews`
+- `has_many photos`
 
 
 ## `reservations`
