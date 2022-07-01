@@ -25,9 +25,10 @@ column name     | data type | details
 `title`           | string    | not null, indexed, unique
 `description`     | string    | not null
 `location`        | string    | not null, indexed, unique
-`price_units`     | string    | not null, default "per night"
 `price`           | integer   | not null
-`service fees`    | integer   | 
+`price_units`     | string    | not null, default "per night"
+`other_fees`      | integer   | 
+`other_fees_type` | string    | 
 `features`        | string    | not null
 `host_id`         | integer   | not null, indexed, foreign key
 `start_date`      | datetime  | 
