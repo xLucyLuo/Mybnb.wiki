@@ -68,7 +68,7 @@ column name     | data type | details
 column name     | data type | details
 ----------------|-----------|-----------------------
 `id `             | integer   | not null, primary key
-`reservation_id   | integer   | not null, indexed, foreign key
+`reservation_id`  | integer   | not null, indexed, foreign key
 `reviewer_id`.    | integer   | not null, indexed, foreign key
 `receiver_id`.    | integer   | not null, indexed, foreign key
 `rating`          | integer   | not null
