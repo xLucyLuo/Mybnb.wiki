@@ -1,6 +1,7 @@
 # MVP List
 Bed2Go, an Airbnb clone, is an online marketplace for users to post and find lodging, primarily homestays for vacation rentals, and tourism activities. 
 
+## Core Features:
 ### 1. Hosting on Heroku (09/05/2022)
 
 ### 2. New account creation, login, and guest/demo login (09/06/2022, 2 days)
@@ -18,13 +19,13 @@ Bed2Go, an Airbnb clone, is an online marketplace for users to post and find lod
 - The features and availability is displayed for each reservation
 
 ### 5. Locations (09/12/2022, 2 days)
-- Users can view listings in map view
+- Users can view listings in Google Maps view
 
 ### 6. Reviews (09/13/2022, 1 days)
 - Users can review listings after their check-out date
 - The average rating and reviews are displayed for each listing
 
-
+## Bonus Features:
 ### 7. User/Host profiles (09/14/2022, 1 days)
 - Users/Hosts have a profile of their past stays/current listings and any reviews
 
