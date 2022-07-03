@@ -86,9 +86,8 @@ column name     | data type | details
 column name     | data type | details
 ----------------|-----------|-----------------------
 `id`              | integer   | not null, primary key
-`reservation_id`  | integer   | not null, indexed, foreign key
+`listing_id`      | integer   | not null, indexed, foreign key
 `reviewer_id`     | integer   | not null, indexed, foreign key
-`receiver_id`     | integer   | not null, indexed, foreign key
 `cleanliness`     | integer   | not null
 `accuracy`        | integer   | not null
 `communication`   | integer   | not null
@@ -99,15 +98,12 @@ column name     | data type | details
 `created_at`      | string    | not null
 `updated_at`      | string    | not null
 
-- `reservation_id` references `reservations`
-- index on `reservation_id`
-- `belongs_to reservation`
+- `listing_id` references `listings`
+- index on `listing_id`
+- `belongs_to listing`
 - `reviewer_id` references `users`
 - index on `reviewer_id`
 - `belongs_to reviewer`
-- `receiver_id` references `users`
-- index on `receiver_id`
-- `belongs_to receiver`
 
 
 
