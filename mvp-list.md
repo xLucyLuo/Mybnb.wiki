@@ -1,5 +1,5 @@
 # MVP List
-Bed2Go, an Airbnb clone, is an online marketplace for users to post and find lodging, primarily homestays for vacation rentals, and tourism activities. 
+Mybnb, an Airbnb clone, is an online marketplace for users to post and find lodging, primarily homestays for vacation rentals, and tourism activities. 
 
 ## Core Features:
 ### 1. Hosting on Heroku (07/05/2022)
