@@ -1,10 +1,10 @@
-Welcome to the Bed2Go wiki!
+Welcome to the Mybnb wiki!
 
-# Bed2Go Design Documents
-[Bed2Go Live](https://github.com/xLucyLuo/Bed2Go/wiki/)
+# Mybnb Design Documents
+[Mybnb Live](https://github.com/xLucyLuo/mybnb/wiki/)
 
-- [MVP list](https://github.com/xLucyLuo/Bed2Go/wiki/mvp-list)
-- [Schema](https://github.com/xLucyLuo/Bed2Go/wiki/schema)
-- [Sample State](https://github.com/xLucyLuo/Bed2Go/wiki/sample-state)
-- [Frontend routes and components](https://github.com/xLucyLuo/Bed2Go/wiki/frontend-routes)
-- [Backend routes](https://github.com/xLucyLuo/Bed2Go/wiki/backend-routes)
+- [MVP list](https://github.com/xLucyLuo/mybnb/wiki/mvp-list)
+- [Schema](https://github.com/xLucyLuo/mybnb/wiki/schema)
+- [Sample State](https://github.com/xLucyLuo/mybnb/wiki/sample-state)
+- [Frontend routes and components](https://github.com/xLucyLuo/mybnb/wiki/frontend-routes)
+- [Backend routes](https://github.com/xLucyLuo/mybnb/wiki/backend-routes)
