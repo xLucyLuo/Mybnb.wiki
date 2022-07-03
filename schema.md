@@ -1,7 +1,7 @@
 ## `users`
 column name     | data type | details
 ----------------|-----------|-----------------------
-`id `             | integer   | not null, primary key
+`id`              | integer   | not null, primary key
 `email`           | string    | not null, indexed, unique
 `first_name`      | string    | not null
 `last_name`       | string    | not null
@@ -24,15 +24,24 @@ column name     | data type | details
 ## `listings`
 column name     | data type | details
 ----------------|-----------|-----------------------
-`id `             | integer   | not null, primary key
+`id`              | integer   | not null, primary key
 `title`           | string    | not null, indexed, unique
 `description`     | string    | not null
-`location`        | string    | not null, indexed, unique
+`address`         | string    | not null
+`state`           | string    | not null
+`city`            | string    | not null
+`zip_code`        | integer   | not null
+`latitude`        | float     | not null
+`longitude`       | float     | not null
 `currency`        | string    | not null
 `price`           | integer   | not null
 `price_units`     | string    | not null, default "per night"
 `other_fees`      | integer   | 
-`other_fees_type` | string    | 
+`other_fees_type` | string    |
+`max_guests`      | integer   | not null
+`num_bedrooms`    | integer   | not null
+`num_beds`        | integer   | not null
+`num_baths`       | integer   | not null
 `features`        | string    | not null
 `host_id`         | integer   | not null, indexed, foreign key
 `start_date`      | datetime  | 
@@ -52,10 +61,10 @@ column name     | data type | details
 ## `reservations`
 column name     | data type | details
 ----------------|-----------|-----------------------
-`id `             | integer   | not null, primary key
+`id`              | integer   | not null, primary key
 `user_id`         | integer   | not null, indexed, foreign key
 `listing_id`      | integer   | not null, indexed, foreign key
-`guests`          | integer   | not null
+`num_guests`      | integer   | not null
 `start_date`      | datetime  | not null
 `end_date`        | datetime  | not null
 `created_at`      | string    | not null
@@ -71,11 +80,16 @@ column name     | data type | details
 ## `reviews`
 column name     | data type | details
 ----------------|-----------|-----------------------
-`id `             | integer   | not null, primary key
+`id`              | integer   | not null, primary key
 `reservation_id`  | integer   | not null, indexed, foreign key
-`reviewer_id`.    | integer   | not null, indexed, foreign key
-`receiver_id`.    | integer   | not null, indexed, foreign key
-`rating`          | integer   | not null
+`reviewer_id`     | integer   | not null, indexed, foreign key
+`receiver_id`     | integer   | not null, indexed, foreign key
+`cleanliness`     | integer   | not null
+`accuracy`        | integer   | not null
+`communication`   | integer   | not null
+`location`        | integer   | not null
+`check-in`        | integer   | not null
+`value`           | integer   | not null
 `comment`         | string    | not null
 `created_at`      | string    | not null
 `updated_at`      | string    | not null
