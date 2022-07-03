@@ -25,6 +25,7 @@ column name     | data type | details
 `title`           | string    | not null, indexed, unique
 `description`     | string    | not null
 `location`        | string    | not null, indexed, unique
+`currency`        | string    | not null
 `price`           | integer   | not null
 `price_units`     | string    | not null, default "per night"
 `other_fees`      | integer   | 
