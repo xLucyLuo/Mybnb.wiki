@@ -28,8 +28,9 @@ column name     | data type | details
 `title`           | string    | not null, indexed, unique
 `description`     | string    | not null
 `address`         | string    | not null
-`state`           | string    | not null, indexed
 `city`            | string    | not null, indexed
+
+`state`           | string    | not null, indexed
 `zip_code`        | integer   | not null, indexed
 `latitude`        | decimal   | not null
 `longitude`       | decimal   | not null
@@ -52,8 +53,8 @@ column name     | data type | details
 `updated_at`      | datetime  | not null
 
 - index on `title`, `unique: true`
-- index on `state`
 - index on `city`
+- index on `state`
 - index on `zip_code`
 - `host_id` references `users`
 - index on `host_id`
