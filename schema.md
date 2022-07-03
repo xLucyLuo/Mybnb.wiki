@@ -42,7 +42,9 @@ column name     | data type | details
 `num_bedrooms`    | integer   | not null
 `num_beds`        | integer   | not null
 `num_baths`       | integer   | not null
-`features`        | string    | not null
+`property_type`   | string    | not null
+`type_of_place`   | string    | not null
+`amenities`       | string    | not null
 `host_id`         | integer   | not null, indexed, foreign key
 `start_date`      | datetime  | 
 `end_date`        | datetime  | 
