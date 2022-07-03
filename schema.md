@@ -28,11 +28,11 @@ column name     | data type | details
 `title`           | string    | not null, indexed, unique
 `description`     | string    | not null
 `address`         | string    | not null
-`state`           | string    | not null
-`city`            | string    | not null
-`zip_code`        | integer   | not null
-`latitude`        | float     | not null
-`longitude`       | float     | not null
+`state`           | string    | not null, indexed
+`city`            | string    | not null, indexed
+`zip_code`        | integer   | not null, indexed
+`latitude`        | decimal   | not null
+`longitude`       | decimal   | not null
 `currency`        | string    | not null
 `price`           | integer   | not null
 `price_units`     | string    | not null, default "per night"
@@ -50,7 +50,9 @@ column name     | data type | details
 `updated_at`      | datetime  | not null
 
 - index on `title`, `unique: true`
-- index on `location`, `unique: true`
+- index on `state`
+- index on `city`
+- index on `zip_code`
 - `host_id` references `users`
 - index on `host_id`
 - `belongs_to host`
