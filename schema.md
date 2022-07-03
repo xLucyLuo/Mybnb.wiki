@@ -29,9 +29,9 @@ column name     | data type | details
 `description`     | string    | not null
 `address`         | string    | not null
 `city`            | string    | not null, indexed
-
 `state`           | string    | not null, indexed
-`zip_code`        | integer   | not null, indexed
+`zip_code`        | string    | not null, indexed
+`country`         | string    | not null, indexed
 `latitude`        | decimal   | not null
 `longitude`       | decimal   | not null
 `currency`        | string    | not null
