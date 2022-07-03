@@ -28,7 +28,7 @@
         hostId: 1,
         startDate: 2015-07-03,
         endDate: undefined,
-        imgUrls: ["https://bed2go.com/photo/listings/1-1.jpg", "https://bed2go.com/photo/listings/1-1.jpg2]
+        imgUrls: ["https://bed2go.com/photo/listings/1-1.jpg", "https://bed2go.com/photo/listings/1-2.jpg"]
       }
     },
     users: {
