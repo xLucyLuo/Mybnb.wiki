@@ -23,4 +23,5 @@
 ### `reservations`
 - `POST /api/likes` - make a reservation for a listing
 - `DELETE /api/likes/:id` - cancel a reservation for a listing
+
 Note: reservations does not include a GET route because we will have these routes render the api/listings/show.json.jbuilder view. See [Sample State](https://github.com/xlucyluo/mybnb/wiki/sample-state).
