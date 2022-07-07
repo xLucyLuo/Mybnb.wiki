@@ -8,10 +8,12 @@
    - SessionForm
 
 - `/listings`
-   - ListingsIndex (by location / filters)
-   - MapsComponent
+   - ListingIndex (by location / filters)
+      - ListingIndexItem
+      - MapComponent
+
 - `/listings/:listingId`
-   - ListingsIndexItem
+   - ListingShow
    - ReviewsIndex (by listing)
    - ReservationForm
 
