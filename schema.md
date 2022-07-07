@@ -33,7 +33,6 @@ column name     | data type | details
 `title`           | string    | not null, indexed, unique
 `description`     | string    | not null
 `location_id`     | integer   | not null, indexed, foreign key
-`listing_photo_id`| integer   | not null, indexed, foreign key
 `currency`        | string    | not null
 `price`           | integer   | not null
 `price_units`     | string    | not null, default "per night"
@@ -45,7 +44,6 @@ column name     | data type | details
 `num_baths`       | integer   | not null
 `property_type`   | string    | not null
 `type_of_place`   | string    | not null
-`amenities_id`    | string    | not null
 `host_id`         | integer   | not null, indexed, foreign key
 `start_date`      | datetime  | 
 `end_date`        | datetime  | 
@@ -56,14 +54,12 @@ column name     | data type | details
 - `location_id` references `locations`
 - index on `location_id`
 - `belongs_to location`
-- `listing_photo_id` references `listing_photos`
-- index on `listing_photo_id`
-- `belongs_to listing_photo`
-- `has_many photos`
 - `host_id` references `users`
 - index on `host_id`
 - `belongs_to host`
 - `has_many reviews`
+- `has_many listing_photos`
+- `has_many listing_features`
 
 
 ## `reservations`
@@ -150,3 +146,27 @@ column name     | data type | details
 - `photo_id` references `photos`
 - index on `photo_id`
 - `belongs_to photo`
+
+## `features`
+column name     | data type | details
+----------------|-----------|-----------------------
+`id`              | integer   | not null, primary key
+`name`            | string    | not null
+`type`            | string    | not null
+`sub-type`        | string    | not null
+
+- `has_many listing_features`
+
+## `listing_features`
+column name     | data type | details
+----------------|-----------|-----------------------
+`id`              | integer   | not null, primary key
+`listing_id`      | integer   | not null, indexed, foreign key
+`feature_id`      | integer   | not null, indexed, foreign key
+
+- `listing_id` references `listings`
+- index on `listing_id`
+- `belongs_to listing`
+- `feature_id` references `features`
+- index on `feature_id`
+- `belongs_to feature`
