@@ -17,7 +17,7 @@ Mybnb, an Airbnb clone, is an online marketplace for users to post and find lodg
    - pricing (calculated, including additional fees)
    - number of guests (drop-down limited by max number of guests)
 
-   (bonus: form will be pre-filled from search filters)
+     (bonus: form will be pre-filled from search filters)
 
 ### 4. Listings View, Search & Filters (Google Map API) (07/10/2022, 4 days)
 - Users can see listings tiles on the homepage (incl. ratings and number of reviews)
