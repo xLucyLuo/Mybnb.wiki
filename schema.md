@@ -7,11 +7,19 @@ column name     | data type | details
 `last_name`       | string    | not null
 `password_digest` | string    | not null
 `session_token`   | string    | not null, indexed, unique
+`location_id`     | integer   | not null, indexed, foreign key
+`photo_id`        | integer   | not null, indexed, foreign key
 `created_at`      | datetime  | not null
 `updated_at`      | datetime  | not null
 
 - index on `email`, `unique: true`
 - index on `session_token`, `unique: true`
+- `location_id` references `locations`
+- index on `location_id`
+- `belongs_to location`
+- `photo_id` references `photos`
+- index on `photo_id`
+- `belongs_to photo`
 - `has_many listings`
 - `has_many reservations`
 - `has_many reviews`
@@ -24,17 +32,12 @@ column name     | data type | details
 `id`              | integer   | not null, primary key
 `title`           | string    | not null, indexed, unique
 `description`     | string    | not null
-`address`         | string    | not null
-`city`            | string    | not null, indexed
-`state`           | string    | not null, indexed
-`zip_code`        | string    | not null, indexed
-`country`         | string    | not null, indexed
-`latitude`        | decimal   | not null
-`longitude`       | decimal   | not null
+`location_id`     | integer   | not null, indexed, foreign key
+`listing_photo_id`| integer   | not null, indexed, foreign key
 `currency`        | string    | not null
 `price`           | integer   | not null
 `price_units`     | string    | not null, default "per night"
-`other_fees`      | integer   | 
+`other_fees`      | string    | 
 `other_fees_type` | string    |
 `max_guests`      | integer   | not null
 `num_bedrooms`    | integer   | not null
@@ -42,7 +45,7 @@ column name     | data type | details
 `num_baths`       | integer   | not null
 `property_type`   | string    | not null
 `type_of_place`   | string    | not null
-`amenities`       | string    | not null
+`amenities_id`    | string    | not null
 `host_id`         | integer   | not null, indexed, foreign key
 `start_date`      | datetime  | 
 `end_date`        | datetime  | 
@@ -50,14 +53,17 @@ column name     | data type | details
 `updated_at`      | datetime  | not null
 
 - index on `title`, `unique: true`
-- index on `city`
-- index on `state`
-- index on `zip_code`
+- `location_id` references `locations`
+- index on `location_id`
+- `belongs_to location`
+- `listing_photo_id` references `listing_photos`
+- index on `listing_photo_id`
+- `belongs_to listing_photo`
+- `has_many photos`
 - `host_id` references `users`
 - index on `host_id`
 - `belongs_to host`
 - `has_many reviews`
-- `has_many photos`
 
 
 ## `reservations`
@@ -69,6 +75,8 @@ column name     | data type | details
 `num_guests`      | integer   | not null
 `start_date`      | datetime  | not null
 `end_date`        | datetime  | not null
+`payment`         | integer   | not null
+`currency`        | string    | not null
 `created_at`      | string    | not null
 `updated_at`      | string    | not null
 
@@ -102,5 +110,43 @@ column name     | data type | details
 - index on `reviewer_id`
 - `belongs_to reviewer`
 
+## `locations`
+column name     | data type | details
+----------------|-----------|-----------------------
+`id`              | integer   | not null, primary key
+`address`         | string    | not null
+`city`            | string    | not null, indexed
+`state`           | string    | not null, indexed
+`zip_code`        | string    | not null, indexed
+`country`         | string    | not null, indexed
+`latitude`        | decimal   | not null
+`longitude`       | decimal   | not null
 
+- index on `city`
+- index on `state`
+- index on `zip_code`
+- `has_many users`
+- `has_many listings`
 
+## `photos`
+column name     | data type | details
+----------------|-----------|-----------------------
+`id`              | integer   | not null, primary key
+`img_url`         | string    | not null
+
+- `has_many users`
+- `has_many listing_photos`
+
+## `listing_photos`
+column name     | data type | details
+----------------|-----------|-----------------------
+`id`              | integer   | not null, primary key
+`listing_id`      | integer   | not null, indexed, foreign key
+`photo_id`        | integer   | not null, indexed, foreign key
+
+- `listing_id` references `listings`
+- index on `listing_id`
+- `belongs_to listing`
+- `photo_id` references `photos`
+- index on `photo_id`
+- `belongs_to photo`
