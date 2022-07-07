@@ -7,32 +7,51 @@ Mybnb, an Airbnb clone, is an online marketplace for users to post and find lodg
 ### 2. New account creation, login, and guest/demo login (07/06/2022, 2 days)
 - Users can sign up, sign in, log out
 - Users can use a demo login to try the site
-- Users can't use certain features without logging in (creating listings and making reservations)
+- Users can't use certain features without logging in (e.g. making reservations)
 
-### 3. Listings (07/08/2022, 2 days)
-- Logged in users can create listings
-- Users can view their listings
-- Logged in users can edit existing listings
+### 3. Reservations (07/08/2022, 2 days)
+- Only logged in users can make reservations
+- Reservations can be made on the Listings show page
+- Reservation form will have selection for:
+   - date availability (calendar)
+   - pricing (calculated, including additional fees)
+   - number of guests (drop-down limited by max number of guests)
 
-### 4. Reservations (07/10/2022, 2 days)
-- Logged in users can make reservations
-- The features and availability is displayed for each reservation
+   (bonus: form will be pre-filled from search filters)
 
-### 5. Locations (07/12/2022, 2 days)
-- Users can view listings in Google Maps view
+### 4. Listings View, Search & Filters (Google Map API) (07/10/2022, 4 days)
+- Users can see listings tiles on the homepage (incl. ratings and number of reviews)
+- Search bar on every page allows Users to lookup listings by:
+   - Location (bonus: recent searches)
+   - Date range (bonus: flexibility)
+   - Number of guests (bonus: type of guest)
+- Filters modal allows Users to specify more details, such as:
+   - price range
+   - type of place
+   - number of rooms and bed
+   - (bonus: property type, amenities, ratings)
+- Search result page will be dynamic, narrowing down listings tiles and Google Map view/pins based on search filters
+- (Bonus: users can change search location using Google Maps view
 
-### 6. Reviews (07/13/2022, 1 days)
-- Users can review listings after their check-out date
-- The average rating and reviews are displayed for each listing
+### 5. Reviews (07/14/2022, 1 days)
+- Users can post reviews on listings (bonus: only accessible after their check-out date)
+- The average rating and number of reviews are displayed for each listing tile
+- The detailed rating and review comments are displayed in listings show page
+- Users can delete and update their reviews
+
+### 6. Production README (07/15/2022, 0.5 days)
 
 ## Bonus Features:
-### 7. User/Host profiles (07/14/2022, 1 days)
-- Users/Hosts have a profile of their past stays/current listings and any reviews
+### 7. User profiles (07/16/2022, 1 days)
+- Users have a profile of their past stays/current reservations
+- Users can see their previous reviews
 
-### 8. Chat (07/15/2022, 2 days)
+### 8. Host Functionality (07/17/2022, 1 days)
+- Users can become a host and create a new listing
+- Hosts can view their current listings and pending listings
+
+### 9. Chat (07/18/2022, 2 days)
 - Users/Hosts can message each other
 
-### 9. Experiences (07/17/2022, 1 days)
+### 9. Experiences (07/20/2022, 1 days)
 - Users/Hosts can book/list tourism activities
-
-### 10. Production README (07/18/2022, 0.5 days)
