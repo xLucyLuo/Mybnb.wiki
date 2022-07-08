@@ -26,8 +26,6 @@
         propertyType: "Apartment",
         typeOfPlace: "Entire place",
         hostId: 1,
-        startDate: 2015-07-03,
-        endDate: undefined,
         imgUrls: ["https://bed2go.com/photo/listings/1-1.jpg", "https://bed2go.com/photo/listings/1-2.jpg"]
       }
     },
