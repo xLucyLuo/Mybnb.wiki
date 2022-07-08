@@ -9,15 +9,15 @@ Mybnb, an Airbnb clone, is an online marketplace for users to post and find lodg
 - Users can use a demo login to try the site
 - Users can't use certain features without logging in (e.g. making reservations)
 
-### 3. Listings View (07/10/2022, 2 days)
+### 3. Listings view (07/10/2022, 2 days)
 - Users can see listings tiles on the homepage (incl. ratings and number of reviews)
 - Listings tiles will be dynamically displayed/narrowed down based on search/filter results
 
-### 4. Google Maps View (07/12/2022)
+### 4. Google Maps view (07/12/2022)
 - Listings can be viewed via Google Maps view, with pins for each location
 - Maps view/pins will be dynamically zoomed/displayed based on search/filter results
 
-### 5. Search Bar & Filters (07/13/2022, 2 days)
+### 5. Search bar & filters (07/13/2022, 2 days)
 - Search bar on every page allows Users to lookup listings by:
    - Location (bonus: recent searches)
    - Date range (bonus: flexibility)
@@ -29,7 +29,7 @@ Mybnb, an Airbnb clone, is an online marketplace for users to post and find lodg
    - (bonus: property type, amenities, ratings)
 - (Bonus: users can change search location using Google Maps view)
 
-### 6. Listing Details and Reservations (07/15/2022, 2 days)
+### 6. Listing details & reservations (07/15/2022, 2 days)
 - Users can click into listing tiles to see the details of a listing
 - Reservations can be made on the listing's show page
 - Only logged in users can make reservations
