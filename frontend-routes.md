@@ -2,7 +2,7 @@
 - NavHeader
    - Home
    - SearchBar
-   - UserMenue
+   - UserMenu
 
 # Frontend Routes:
 - `/`
