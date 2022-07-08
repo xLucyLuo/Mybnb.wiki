@@ -1,4 +1,10 @@
-# Frontend Routes
+# Global Components:
+- NavHeader
+   - Home
+   - SearchBar
+   - UserMenue
+
+# Frontend Routes:
 - `/`
    - Splash
       - ListingsIndex
