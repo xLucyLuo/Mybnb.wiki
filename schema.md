@@ -92,7 +92,7 @@ column name     | data type | details
 `accuracy`        | integer   | not null
 `communication`   | integer   | not null
 `location`        | integer   | not null
-`check-in`        | integer   | not null
+`check_in`        | integer   | not null
 `value`           | integer   | not null
 `comment`         | string    | not null
 `created_at`      | string    | not null
