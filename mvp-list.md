@@ -13,7 +13,7 @@ Mybnb, an Airbnb clone, is an online marketplace for users to post and find lodg
 - Users can see listings tiles on the homepage (incl. ratings and number of reviews)
 - Listings tiles will be dynamically displayed/narrowed down based on search/filter results
 
-## 4. Google Maps View (07/12/2022)
+### 4. Google Maps View (07/12/2022)
 - Listings can be viewed via Google Maps view, with pins for each location
 - Maps view/pins will be dynamically zoomed/displayed based on search/filter results
 
