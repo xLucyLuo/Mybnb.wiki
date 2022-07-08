@@ -49,22 +49,22 @@ Mybnb, an Airbnb clone, is an online marketplace for users to post and find lodg
 ### 8. Production README (07/18/2022)
 
 ## Bonus Features:
-### 7. Private User profile (07/19/2022)
+### 9. Private User profile (07/19/2022)
 - Users can see their trips (i.e. past/upcoming reservations)
    - Users can click into reservation tiles to see the details of a reservation
    - Users can change and cancel their upcoming reservations
 - Users can see their previous reviews
    - Users can delete and update their reviews
 
-### 8. Host functionality (07/20/2022)
+### 10. Host functionality (07/20/2022)
 - Users can become a host and create a new listing
 - Hosts can view their current listings and pending listings
 
-### 9. Chat (07/21/2022, 2 days)
+### 11. Chat (07/21/2022, 2 days)
 - Users/Hosts can message each other
 
-### 10. Wishlist (07/23/2022)
+### 12. Wishlist (07/23/2022)
 - Users can add listings to Wishlist
 
-### 11. Experiences (07/24/2022)
+### 13. Experiences (07/24/2022)
 - Users/Hosts can book/list tourism activities
