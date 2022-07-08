@@ -34,7 +34,7 @@ column name     | data type | details
 `description`     | string    | not null
 `location_id`     | integer   | not null, indexed, foreign key
 `currency`        | string    | not null
-`price`           | integer   | not null
+`price`           | decimal   | not null
 `price_units`     | string    | not null, default "per night"
 `other_fees`      | string    | 
 `other_fees_type` | string    |
@@ -71,7 +71,7 @@ column name     | data type | details
 `num_guests`      | integer   | not null
 `start_date`      | datetime  | not null
 `end_date`        | datetime  | not null
-`payment`         | integer   | not null
+`payment`         | decimal   | not null
 `currency`        | string    | not null
 `created_at`      | string    | not null
 `updated_at`      | string    | not null
