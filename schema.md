@@ -106,7 +106,7 @@ column name     | data type | details
 `id`              | integer   | not null, primary key
 `name`            | string    | not null
 `type`            | string    | not null
-`sub-type`        | string    | not null
+`subtype`        | string    | not null
 
 - `has_many listing_features`
 
