@@ -93,8 +93,9 @@ column name     | data type | details
 `state`           | string    | not null, indexed
 `zip_code`        | string    | not null, indexed
 `country`         | string    | not null, indexed
-`lat`        | decimal   | not null
-`lng`       | decimal   | not null
+`region`          | string    | not null, indexed
+`lat`             | decimal   | not null
+`lng`             | decimal   | not null
 
 - `has_many users`
 - `has_many listings`
