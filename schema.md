@@ -45,8 +45,7 @@ column name     | data type | details
 `property_type`   | string    | not null
 `type_of_place`   | string    | not null
 `host_id`         | integer   | not null, indexed, foreign key
-`start_date`      | datetime  | 
-`end_date`        | datetime  | 
+`is_posted`       | boolean   | not null
 `created_at`      | datetime  | not null
 `updated_at`      | datetime  | not null
 
