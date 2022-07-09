@@ -7,11 +7,9 @@ column name     | data type | details
 `last_name`       | string    | not null
 `password_digest` | string    | not null
 `session_token`   | string    | not null, indexed, unique
-`location_id`     | integer   | not null, indexed, foreign key
 `created_at`      | datetime  | not null
 `updated_at`      | datetime  | not null
 
-- `belongs_to location`
 - `has_many listings`
 - `has_many reservations`
 - `has_many chats`
