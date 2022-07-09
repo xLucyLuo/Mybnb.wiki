@@ -95,7 +95,6 @@ column name     | data type | details
 `lat`             | decimal   | not null
 `lng`             | decimal   | not null
 
-- `has_many users`
 - `has_many listings`
 
 ## `features`
