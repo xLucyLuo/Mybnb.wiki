@@ -22,7 +22,14 @@ column name     | data type | details
 `id`              | integer   | not null, primary key
 `title`           | string    | not null, indexed, unique
 `description`     | string    | not null
-`location_id`     | integer   | not null, indexed, foreign key
+`address`         | string    | not null
+`city`            | string    | not null, indexed
+`state`           | string    | not null, indexed
+`zip_code`        | string    | not null, indexed
+`country`         | string    | not null, indexed
+`region`          | string    | not null, indexed
+`lat`             | decimal   | not null
+`lng`             | decimal   | not null
 `currency`        | string    | not null
 `price`           | decimal   | not null
 `price_units`     | string    | not null, default "per night"
@@ -39,7 +46,6 @@ column name     | data type | details
 `created_at`      | datetime  | not null
 `updated_at`      | datetime  | not null
 
-- `belongs_to location`
 - `belongs_to host`
 - `has_many reviews`
 - `has_many listing_features`
@@ -81,21 +87,6 @@ column name     | data type | details
 
 - `belongs_to listing`
 - `belongs_to reviewer`
-
-## `locations`
-column name     | data type | details
-----------------|-----------|-----------------------
-`id`              | integer   | not null, primary key
-`address`         | string    | not null
-`city`            | string    | not null, indexed
-`state`           | string    | not null, indexed
-`zip_code`        | string    | not null, indexed
-`country`         | string    | not null, indexed
-`region`          | string    | not null, indexed
-`lat`             | decimal   | not null
-`lng`             | decimal   | not null
-
-- `has_many listings`
 
 ## `features`
 column name     | data type | details
