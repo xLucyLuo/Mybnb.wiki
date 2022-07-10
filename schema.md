@@ -22,7 +22,7 @@ column name     | data type | details
 `id`              | integer   | not null, primary key
 `title`           | string    | not null, indexed, unique
 `description`     | string    | not null
-`address`         | string    | not null
+`street_address`  | string    | not null
 `city`            | string    | not null, indexed
 `state`           | string    | not null, indexed
 `zip_code`        | string    | not null, indexed
@@ -93,8 +93,10 @@ column name     | data type | details
 ----------------|-----------|-----------------------
 `id`              | integer   | not null, primary key
 `name`            | string    | not null
+`description`     | string    | not null
 `type`            | string    | not null
-`subtype`        | string    | not null
+`subtype`         | string    | not null
+`important`       | boolean   | not null
 
 - `has_many listing_features`
 
