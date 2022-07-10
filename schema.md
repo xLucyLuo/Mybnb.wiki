@@ -96,7 +96,6 @@ column name     | data type | details
 `description`     | string    | not null
 `type`            | string    | not null
 `subtype`         | string    | not null
-`special`         | boolean   | not null, default false
 
 - `has_many listing_features`
 
