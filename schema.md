@@ -13,7 +13,7 @@ column name     | data type | details
 - `has_many listings`
 - `has_many reservations`
 - `has_many chats`
-- `has_many photo`
+- `has_many photos`
 
 
 ## `listings`
