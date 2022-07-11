@@ -6,7 +6,7 @@
         id: 1,
         title: "Super renovated studio in the quiet old town",
         description: "Very nice independent furnished studio renovated in the city center.",
-        address: "9 Rue des Jardins",
+        street_address: "9 Rue des Jardins",
         city: "Strasbourg",
         state: "Alsace",
         zipCode: "67000",
