@@ -61,7 +61,7 @@ column name     | data type | details
 `start_date`      | datetime  | not null
 `end_date`        | datetime  | not null
 `payment`         | decimal   | not null
-`currency`        | string    | not null
+`currency`        | string    | not null, default "USD"
 `created_at`      | string    | not null
 `updated_at`      | string    | not null
 
