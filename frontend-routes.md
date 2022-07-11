@@ -7,8 +7,8 @@
 # Frontend Routes:
 - `/`
    - Splash
-      - ListingsIndex
-         - ListingsIndexItem
+      - ListingIndex
+         - ListingIndexItem
 
 - `/login`
    - SessionForm
@@ -17,19 +17,19 @@
    - SessionForm
 
 - `/listings`
-   - ListingsIndex (by location / filters)
-      - ListingsIndexItem
+   - ListingIndex (by location / filters)
+      - ListingIndexItem
       - MapComponent
 
 - `/listings/:listingId`
    - ListingShow
-   - ReviewsIndex (by listing)
-      - ReviewsIndexItem
+   - ReviewIndex (by listing)
+      - ReviewIndexItem
    - CreateReservationForm (pre-filled based on search)
 
 - `/trips`
-   - ReservationsIndex
-      - ReservationsIndexItem
+   - ReservationIndex
+      - ReservationIndexItem
 
 - `/trips/:reservationId`
    - ReservationShow
@@ -41,8 +41,8 @@
 
 - `/users/reviews`
    - PendingReviews
-   - ReviewsIndex (by user)
-      - ReviewsIndexItem
+   - ReviewIndex (by user)
+      - ReviewIndexItem
       - Edit button
       - Delete button
 
