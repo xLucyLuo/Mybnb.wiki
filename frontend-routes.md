@@ -54,6 +54,6 @@
 
 - `/users/:userId`
    - ProfileComponent
-   - (bonus: ListingsIndex (by user/owner))
+   - (bonus: ListingIndex (by user/owner))
 
 
