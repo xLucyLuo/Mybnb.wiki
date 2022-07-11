@@ -29,7 +29,7 @@ column name     | data type | details
 `region`          | string    | not null, indexed
 `lat`             | decimal   | not null
 `lng`             | decimal   | not null
-`currency`        | string    | not null, default: "USD"
+`currency`        | string    | not null, default "USD"
 `price`           | decimal   | not null
 `price_units`     | string    | not null, default "per night"
 `other_fees`      | string    | 
