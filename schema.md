@@ -27,8 +27,8 @@ column name     | data type | details
 `zip_code`        | string    | not null, indexed
 `country`         | string    | not null, indexed
 `region`          | string    | not null, indexed
-`lat`             | decimal   | not null
-`lng`             | decimal   | not null
+`lat`             | float     | not null
+`lng`             | float     | not null
 `currency`        | string    | not null, default "USD"
 `price`           | decimal   | not null
 `price_units`     | string    | not null, default "per night"
