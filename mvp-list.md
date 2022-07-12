@@ -23,11 +23,11 @@ Mybnb, an Airbnb clone, is an online marketplace for users to post and find lodg
    - Date range (bonus: flexibility)
    - Number of guests (bonus: type of guest)
 - Filters modal allows Users to specify more details, such as:
+   - Google Maps view allows Users to search by location
    - price range
    - type of place
    - number of rooms and bed
    - (bonus: property type, amenities, ratings)
-- Google Maps view allows Users to search by location
 
 ### 6. Listing details & reservations (07/15/2022, 2 days)
 - Users can click into listing tiles to see the details of a listing
