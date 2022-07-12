@@ -30,7 +30,7 @@ column name     | data type | details
 `lat`             | float     | not null
 `lng`             | float     | not null
 `currency`        | string    | not null, default "USD"
-`price`           | decimal   | not null
+`price`           | float     | not null
 `price_units`     | string    | not null, default "per night"
 `other_fees`      | string    | 
 `other_fees_type` | string    |
@@ -60,7 +60,7 @@ column name     | data type | details
 `num_guests`      | integer   | not null
 `start_date`      | datetime  | not null
 `end_date`        | datetime  | not null
-`payment`         | decimal   | not null
+`payment`         | float     | not null
 `currency`        | string    | not null, default "USD"
 `created_at`      | string    | not null
 `updated_at`      | string    | not null
