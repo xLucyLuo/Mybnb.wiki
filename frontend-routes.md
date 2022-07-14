@@ -39,18 +39,18 @@
 - `/trips/:reservationId/edit`
    - EditReservationForm (pre-filled based on reservation)
 
+- `reviews/new`
+   - CreateReviewForm (only accessible after reservation end date)
+
+- `reviews/:reviewsId/edit`
+   - EditReviewForm (pre-filled based on review)
+
 - `/users/reviews`
    - PendingReviews
    - ReviewIndex (by user)
       - ReviewIndexItem
       - Edit button
       - Delete button
-
-- `users/reviews/new`
-   - CreateReviewForm (only accessible after reservation end date)
-
-- `users/reviews/:reviewsId/edit`
-   - EditReviewForm (pre-filled based on review)
 
 - `/users/:userId`
    - ProfileComponent
