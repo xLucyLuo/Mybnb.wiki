@@ -1,7 +1,7 @@
 Welcome to the Mybnb wiki!
 
 # Mybnb Design Documents
-[Mybnb Live](https://github.com/xLucyLuo/mybnb/wiki/)
+[Mybnb Live](https://mybnb-lucyluo.herokuapp.com/#/)
 
 - [MVP list](https://github.com/xLucyLuo/mybnb/wiki/mvp-list)
 - [Schema](https://github.com/xLucyLuo/mybnb/wiki/schema)
