@@ -41,9 +41,9 @@ Mybnb, an Airbnb clone, is an online marketplace for users to post and find lodg
    (bonus: form will be pre-filled from search filters)
 
 ### 7. Reviews (07/17/2022)
-- Users can post reviews on previous trips
+- Users can post reviews on trips
 - The average rating and number of reviews are displayed for each listing tile
-- The detailed rating and review comments are displayed in listings show page
+- The average rating breakdown by category and review comments are displayed in listings show page
 - Users can delete and update their reviews
 
 ### 8. Production README (07/18/2022)
